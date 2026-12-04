@@ -1,7 +1,7 @@
 # Gemma 4 SWE Agent Systems & Empirical Study
 
 **Google — The Gemma 4 Developer Agent Competition (Kaggle)**  
-**Preliminary Standing: Rank 148 / 7,228 Teams (Top 2.05% · Silver Medal Zone · +1,370 Private LB Climb)**
+**Preliminary Standing: Rank 144 / 7,142 Teams (Top 2% · Silver Medal Zone · +1,370 Private LB Climb)**
 
 ![System Architecture](assets/fig1_system_architecture.png)
 
