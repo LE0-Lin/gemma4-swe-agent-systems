@@ -1,0 +1,6 @@
+name: swe_two_stage_asym_agent
+agent_class: SequentialAgent
+description: "Two-stage asymmetric-thinking SWE agent: fast solver (2048) followed by fresh-context deep auditor/refiner (4096)."
+sub_agents:
+  - config_path: sub_agents/solver.yaml
+  - config_path: sub_agents/auditor.yaml

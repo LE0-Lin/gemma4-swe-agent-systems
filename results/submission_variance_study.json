@@ -1,0 +1,28 @@
+{
+  "competition": "Google - The Gemma 4 Developer Agent Competition (Kaggle)",
+  "preliminary_private_rank": 148,
+  "total_teams": 7228,
+  "public_rank_before_reveal": 1518,
+  "best_private_score": 0.18,
+  "second_best_private_score": 0.17,
+  "submissions": [
+    {"date_utc": "2026-10-08", "family": "SingleAgent_Early_20Calls", "zip_sha256_prefix": "f3534769cd8c", "public_score": 0.10, "private_score": 0.06, "status": "COMPLETE"},
+    {"date_utc": "2026-10-24", "family": "BudgetAware_28Calls_Temp02", "zip_sha256_prefix": "6ff73d104725", "public_score": 0.15, "private_score": 0.15, "status": "COMPLETE"},
+    {"date_utc": "2026-11-03", "family": "CompactPrompt_Temp00", "zip_sha256_prefix": "a8c4120e9b31", "public_score": 0.12, "private_score": 0.10, "status": "COMPLETE"},
+    {"date_utc": "2026-11-04", "family": "BudgetFit_28Calls", "zip_sha256_prefix": "d19e7724c102", "public_score": 0.13, "private_score": 0.13, "status": "COMPLETE"},
+    {"date_utc": "2026-11-08", "family": "BudgetAware_28Calls_Temp02", "zip_sha256_prefix": "6ff73d104725", "public_score": 0.13, "private_score": 0.13, "status": "COMPLETE"},
+    {"date_utc": "2026-11-09", "family": "StructuredWorkflow_28Calls_Temp02", "zip_sha256_prefix": "451ff6833a79", "public_score": 0.18, "private_score": 0.18, "status": "COMPLETE"},
+    {"date_utc": "2026-11-10", "family": "StructuredWorkflow_28Calls_Temp02", "zip_sha256_prefix": "451ff6833a79", "public_score": 0.12, "private_score": 0.13, "status": "COMPLETE"},
+    {"date_utc": "2026-11-11", "family": "DoubtTriggeredCheck_28Calls", "zip_sha256_prefix": "faba11d620ed", "public_score": 0.18, "private_score": 0.15, "status": "COMPLETE"},
+    {"date_utc": "2026-11-12", "family": "HigherTemp_04_28Calls", "zip_sha256_prefix": "b78ff9c314a4", "public_score": 0.17, "private_score": 0.10, "status": "COMPLETE"},
+    {"date_utc": "2026-11-13", "family": "StructuredWorkflow_28Calls_Temp02", "zip_sha256_prefix": "451ff6833a79", "public_score": 0.13, "private_score": 0.13, "status": "COMPLETE"},
+    {"date_utc": "2026-11-14", "family": "RepairLab_28Calls", "zip_sha256_prefix": "450ba9da74a7", "public_score": 0.18, "private_score": 0.15, "status": "COMPLETE"},
+    {"date_utc": "2026-11-15", "family": "StructuredWorkflow_28Calls_Temp02", "zip_sha256_prefix": "451ff6833a79", "public_score": 0.15, "private_score": 0.13, "status": "COMPLETE"},
+    {"date_utc": "2026-11-16", "family": "StructuredWorkflow_28Calls_Temp02", "zip_sha256_prefix": "451ff6833a79", "public_score": null, "private_score": null, "status": "TIMEOUT"},
+    {"date_utc": "2026-11-17", "family": "AdapterRank16_28Calls", "zip_sha256_prefix": "76fa9c00e6d6", "public_score": 0.18, "private_score": 0.15, "status": "COMPLETE"},
+    {"date_utc": "2026-11-18", "family": "ExpandedBudget_40Calls", "zip_sha256_prefix": "2b1800da6493", "public_score": 0.17, "private_score": 0.13, "status": "COMPLETE"},
+    {"date_utc": "2026-11-20", "family": "StructuredWorkflow_28Calls_Temp02", "zip_sha256_prefix": "451ff6833a79", "public_score": 0.13, "private_score": 0.15, "status": "COMPLETE"},
+    {"date_utc": "2026-12-01", "family": "RepairLab_28Calls", "zip_sha256_prefix": "450ba9da74a7", "public_score": 0.18, "private_score": 0.15, "status": "COMPLETE"},
+    {"date_utc": "2026-12-02", "family": "AdapterRank16_28Calls", "zip_sha256_prefix": "76fa9c00e6d6", "public_score": 0.13, "private_score": 0.17, "status": "COMPLETE"}
+  ]
+}

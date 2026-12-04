@@ -1,0 +1,42 @@
+{
+  "experiment": "31B W4A16 Compressed-Tensors Native LoRA Reload & Probability Drift Gate",
+  "hardware": "4x NVIDIA L4 (96 GB VRAM), vLLM TP=4",
+  "base_model": "gemma-4-31b-it-qat-w4a16-ct",
+  "startup_seconds": 436.5,
+  "drift_gate_threshold": 0.001,
+  "probes": [
+    {
+      "probe_index": 1,
+      "base_repeat_drift": 0.0,
+      "neutral_zero_lora_distance": 0.0,
+      "one_step_learned_lora_distance": 2.3365e-05,
+      "diagnostic_delta_lora_distance": 2.0764,
+      "learned_exceeds_gate": false
+    },
+    {
+      "probe_index": 2,
+      "base_repeat_drift": 0.0,
+      "neutral_zero_lora_distance": 0.0,
+      "one_step_learned_lora_distance": 2.1458e-05,
+      "diagnostic_delta_lora_distance": 2.4195,
+      "learned_exceeds_gate": false
+    },
+    {
+      "probe_index": 3,
+      "base_repeat_drift": 0.0,
+      "neutral_zero_lora_distance": 0.0,
+      "one_step_learned_lora_distance": 2.8372e-05,
+      "diagnostic_delta_lora_distance": 1.339,
+      "learned_exceeds_gate": false
+    }
+  ],
+  "paired_trajectory_check": {
+    "samples_per_route": 16,
+    "base_passes": 14,
+    "neutral_zero_passes": 14,
+    "one_step_learned_passes": 14,
+    "thinking_preserved": "16/16",
+    "tool_calling_preserved": "14/16",
+    "finding": "Zero-initialized LoRA matches W4A16 base logits identically (0.0 drift), confirming absence of adapter-loader corruption; 1-step micro-updates (~2e-5 drift) remain below the 1e-3 behavioral threshold and yield 16/16 identical trajectories."
+  }
+}

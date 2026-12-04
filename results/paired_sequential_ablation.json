@@ -1,0 +1,142 @@
+{
+  "experiment": "Paired Two-Stage SequentialAgent vs. Single-Agent Control",
+  "hardware": "4x NVIDIA L4 (96 GB VRAM), vLLM TP=4, gemma-4-31b-it-qat-w4a16-ct",
+  "harness": "google-adk 1.36.1 + swegemma 0.2.11 + adk_submission 0.2.13",
+  "seed": 11901,
+  "shared_budget": {
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "thinking_budget_tokens": 4096
+  },
+  "controls_passed": true,
+  "controls_count": 8,
+  "SA1_solved": 2,
+  "TS2_solved": 2,
+  "paired_wins": 0,
+  "paired_losses": 0,
+  "paired_ties": 4,
+  "pairs": [
+    {
+      "task_id": "fastapi_14512",
+      "SA1": false,
+      "TS2": false,
+      "result": "tie"
+    },
+    {
+      "task_id": "rich_3953",
+      "SA1": false,
+      "TS2": false,
+      "result": "tie"
+    },
+    {
+      "task_id": "fastapi_14459",
+      "SA1": true,
+      "TS2": true,
+      "result": "tie"
+    },
+    {
+      "task_id": "rich_3894",
+      "SA1": true,
+      "TS2": true,
+      "result": "tie"
+    }
+  ],
+  "rows": [
+    {
+      "task_id": "fastapi_14512",
+      "variant": "SA1",
+      "resolved": false,
+      "tool_calls": 28,
+      "total_llm_calls": 31,
+      "wall_s": 400.2,
+      "agent_error": null,
+      "patch_chars": 1724,
+      "diff_files": ["b/reproduce_issue.py"],
+      "wire_stages": {"single": 33}
+    },
+    {
+      "task_id": "fastapi_14512",
+      "variant": "TS2",
+      "resolved": false,
+      "tool_calls": 28,
+      "total_llm_calls": 34,
+      "wall_s": 348.0,
+      "agent_error": null,
+      "patch_chars": 3605,
+      "diff_files": ["b/fastapi/params.py"],
+      "wire_stages": {"solver": 29, "single": 1, "auditor": 5}
+    },
+    {
+      "task_id": "rich_3953",
+      "variant": "SA1",
+      "resolved": false,
+      "tool_calls": 22,
+      "total_llm_calls": 24,
+      "wall_s": 323.5,
+      "agent_error": null,
+      "patch_chars": 1255,
+      "diff_files": ["b/rich/cells.py"],
+      "wire_stages": {"single": 26}
+    },
+    {
+      "task_id": "rich_3953",
+      "variant": "TS2",
+      "resolved": false,
+      "tool_calls": 20,
+      "total_llm_calls": 21,
+      "wall_s": 483.7,
+      "agent_error": "Agent exceeded session timeout (8 min)",
+      "patch_chars": 1284,
+      "diff_files": ["b/rich/cells.py"],
+      "wire_stages": {"solver": 19, "single": 1, "auditor": 3}
+    },
+    {
+      "task_id": "fastapi_14459",
+      "variant": "SA1",
+      "resolved": true,
+      "tool_calls": 22,
+      "total_llm_calls": 24,
+      "wall_s": 428.8,
+      "agent_error": null,
+      "patch_chars": 500,
+      "diff_files": ["b/fastapi/dependencies/models.py"],
+      "wire_stages": {"single": 27}
+    },
+    {
+      "task_id": "fastapi_14459",
+      "variant": "TS2",
+      "resolved": true,
+      "tool_calls": 28,
+      "total_llm_calls": 32,
+      "wall_s": 408.3,
+      "agent_error": null,
+      "patch_chars": 505,
+      "diff_files": ["b/fastapi/dependencies/models.py"],
+      "wire_stages": {"solver": 28, "single": 1, "auditor": 4}
+    },
+    {
+      "task_id": "rich_3894",
+      "variant": "SA1",
+      "resolved": true,
+      "tool_calls": 14,
+      "total_llm_calls": 16,
+      "wall_s": 159.0,
+      "agent_error": null,
+      "patch_chars": 790,
+      "diff_files": ["b/rich/_inspect.py"],
+      "wire_stages": {"single": 16}
+    },
+    {
+      "task_id": "rich_3894",
+      "variant": "TS2",
+      "resolved": true,
+      "tool_calls": 19,
+      "total_llm_calls": 22,
+      "wall_s": 214.4,
+      "agent_error": null,
+      "patch_chars": 595,
+      "diff_files": ["b/rich/_inspect.py"],
+      "wire_stages": {"solver": 10, "auditor": 12}
+    }
+  ]
+}

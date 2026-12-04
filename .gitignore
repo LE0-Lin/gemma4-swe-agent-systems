@@ -1,0 +1,36 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Competition datasets, snapshots, wheels, and model weights (never commit)
+*.tgz
+*.tar.gz
+*.whl
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+tasks.jsonl
+*test_patch*
+*gold_patch*
+
+# Credentials & local environment secrets
+.env
+*.pem
+*.key
+kaggle.json
+*credentials*
+*token*
+
+# OS & IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,98 @@
+{
+  "experiment": "Benchmark Reference-Patch & Hermetic Chroot Verifier Soundness Audit",
+  "verifier": "swegemma 0.2.11 official CPU verification harness",
+  "controls_tested": 10,
+  "finding_summary": "3/4 audited tasks show clean separation (no_patch -> exit 1, gold_patch -> exit 0) under the official verifier. Task `rich_3469` fails even with the official `gold_patch` applied (AssertionError, exit 1) identically in both the trusted host SubprocessManager and the hermetic ChrootManager, proving a benchmark reference-patch/test mismatch rather than sandbox isolation drift.",
+  "controls": [
+    {
+      "task_id": "rich_3469",
+      "manager": "original_trusted_manager",
+      "control": "no_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 7.01,
+      "matches_expected": true
+    },
+    {
+      "task_id": "rich_3469",
+      "manager": "original_trusted_manager",
+      "control": "gold_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 4.28,
+      "matches_expected": false
+    },
+    {
+      "task_id": "rich_3469",
+      "manager": "chroot_manager",
+      "control": "no_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 36.34,
+      "matches_expected": true
+    },
+    {
+      "task_id": "rich_3469",
+      "manager": "chroot_manager",
+      "control": "gold_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 36.91,
+      "matches_expected": false
+    },
+    {
+      "task_id": "rich_3278",
+      "manager": "original_trusted_manager",
+      "control": "no_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 5.55,
+      "matches_expected": true
+    },
+    {
+      "task_id": "rich_3278",
+      "manager": "original_trusted_manager",
+      "control": "gold_patch",
+      "resolved": true,
+      "test_exit_code": 0,
+      "wall_seconds": 3.51,
+      "matches_expected": true
+    },
+    {
+      "task_id": "fastapi_13537",
+      "manager": "original_trusted_manager",
+      "control": "no_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 9.42,
+      "matches_expected": true
+    },
+    {
+      "task_id": "fastapi_13537",
+      "manager": "original_trusted_manager",
+      "control": "gold_patch",
+      "resolved": true,
+      "test_exit_code": 0,
+      "wall_seconds": 4.49,
+      "matches_expected": true
+    },
+    {
+      "task_id": "fastapi_5624",
+      "manager": "original_trusted_manager",
+      "control": "no_patch",
+      "resolved": false,
+      "test_exit_code": 1,
+      "wall_seconds": 8.77,
+      "matches_expected": true
+    },
+    {
+      "task_id": "fastapi_5624",
+      "manager": "original_trusted_manager",
+      "control": "gold_patch",
+      "resolved": true,
+      "test_exit_code": 0,
+      "wall_seconds": 4.46,
+      "matches_expected": true
+    }
+  ]
+}
