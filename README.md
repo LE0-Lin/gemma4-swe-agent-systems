@@ -1,7 +1,7 @@
 # Gemma 4 SWE Agent Systems & Empirical Study
 
 **Google — The Gemma 4 Developer Agent Competition (Kaggle)**  
-**Preliminary Standing: Rank 144 / 7,142 Teams (Top 2% · Silver Medal Zone · +1,370 Private LB Climb)**
+**Official Result: Silver Medal · Ranked 144th of 7,142 Teams (Top 2.0%) · [Kaggle Certificate](https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent)**
 
 ![System Architecture](assets/fig1_system_architecture.png)
 
@@ -52,12 +52,12 @@ Before spending GPU quota or submission slots on PEFT LoRA checkpoints for `gemm
 
 ---
 
-### 4. Statistical Variance Modeling & Anti-Shakeup Selection (`#1,518 -> #148`)
+### 4. Statistical Variance Modeling & Repeat-Validated Selection (144th / 7,142)
 Under `vLLM` continuous dynamic batching (`TP=4`, `temperature=0.2`), minor prefill/decode scheduling jitter branches early tool trajectories. Across **18 official leaderboard evaluations** (`results/submission_variance_study.json`), submitting an identical ZIP archive (`sha256: 451ff6833a79`) 6 times yielded **`0.12, 0.13, 0.13, 0.15, 0.18`** on Public LB ($\hat{\mu} = 0.142, \hat{\sigma} = 0.024$) plus 1 queue timeout—demonstrating that single-run `0.20–0.22` Public LB spikes lie inside the $+2\sigma$ sampling tail.
 
 ![Variance Modeling and Private LB Shake-up](assets/fig2_variance_and_shakeup.png)
 
-By enforcing `SHA-256` archive locking and hedging across variance-tested 28-call structured workflows (`0.18` Private) and Rank-16 adapter configurations (`0.13` Public -> **`0.17` Private**) rather than overfitting to single-run Public highs, our standing rose **+1,370 places** on the Private Leaderboard.
+By enforcing `SHA-256` archive locking and selecting variance-tested 28-call structured workflows (`0.18` Private) alongside Rank-16 adapter configurations (`0.17` Private) instead of chasing single-run Public LB outliers, the final submission finished **144th of 7,142 teams (Top 2.0%, Silver Medal)**.
 
 ---
 
