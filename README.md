@@ -1,11 +1,45 @@
-# Gemma 4 SWE Agent Systems & Empirical Study
+<p align="center">
+  <img src="assets/repo-banner.svg" alt="Gemma 4 SWE Agent Systems — Kaggle Silver Medal" width="100%">
+</p>
 
-**Google — The Gemma 4 Developer Agent Competition (Kaggle)**  
-**Official Result: Silver Medal · Ranked 144th of 7,142 Teams (Top 2.0%) · [Kaggle Certificate](https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent)**
+<h1 align="center">Gemma 4 SWE Agent Systems & Empirical Study</h1>
+
+<p align="center">
+  <strong>Kaggle Competition Silver Medal (Ranked 144th / 7,142 Teams · Top 2.0%) — Google: The Gemma 4 Developer Agent Competition</strong><br>
+  <sub>Solo Entry · <strong>4× NVIDIA L4 (96 GB VRAM)</strong> · <code>vLLM 0.19.1 (TP=4)</code> · <code>gemma-4-31b-it-qat-w4a16-ct</code> · Declarative Google ADK</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.kaggle.com/competitions/gemma-4-developer-agent"><img src="https://img.shields.io/badge/Kaggle-Silver%20Medal%20(Top%202.0%25)-C0C0C0?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Silver Medal"></a>
+  <img src="https://img.shields.io/badge/Rank-144%20%2F%207%2C142-0b7285?style=flat-square" alt="Rank 144 of 7,142">
+  <a href="https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent"><img src="https://img.shields.io/badge/Certificate-Verified%20on%20Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Official Kaggle Certificate"></a>
+  <img src="https://img.shields.io/badge/Stack-Python%20%C2%B7%20vLLM%20%C2%B7%20Google%20ADK-3776AB?style=flat-square" alt="Python vLLM Google ADK">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License"></a>
+</p>
+
+<p align="center">
+  <a href="#1-root-causing-google-adk-1361-compaction-tool-loss--declarative-sequentialagent">ADK Handoff</a> ·
+  <a href="#2-os-level-hermetic-sandbox-chroot--uid-65534--verifier-soundness-audit">Chroot Sandbox</a> ·
+  <a href="#3-31b-w4a16-compressed-tensors-native-lora-serving--1e-3-drift-gate">W4A16 LoRA Gate</a> ·
+  <a href="#4-statistical-variance-modeling--repeat-validated-selection-144th--7142">Variance Study</a> ·
+  <a href="#quick-verification-python-310--pyyaml">Quick Verification</a> ·
+  <a href="https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent">Official Certificate</a>
+</p>
+
+---
+
+## Overview & Official Standing
+
+| Field | Detail |
+| :--- | :--- |
+| Competition | **Google — The Gemma 4 Developer Agent Competition** (Kaggle Featured Code Competition) |
+| Final Standing | **144th / 7,142 teams (Top 2.0%, Solo Silver Medal)** · [Verified Kaggle Certificate](https://www.kaggle.com/certification/competitions/leolin05/gemma-4-developer-agent) |
+| Execution Budget | **4× NVIDIA L4 GPUs (96 GB VRAM)** · `vLLM 0.19.1` (`TP=4`) · `gemma-4-31b-it-qat-w4a16-ct` · 9-hour evaluation cap |
+| Core Systems Artifacts | Declarative `SequentialAgent` handoff · unprivileged `chroot` verifier · `vLLM` W4A16 LoRA drift gate · 18-run variance study |
 
 ![System Architecture](assets/fig1_system_architecture.png)
 
-This repository contains the multi-stage `google-adk` agent architecture, OS-level hermetic `chroot` evaluation sandbox, 31B W4A16 LoRA serving verification gates, and controlled empirical studies developed for autonomous Python repository repair under strict hardware and wall-clock limits (**4× NVIDIA L4 GPUs · 96 GB VRAM · `vLLM 0.19.1` `TP=4` · `gemma-4-31b-it-qat-w4a16-ct`**).
+This repository contains the multi-stage `google-adk` agent architecture, OS-level hermetic `chroot` evaluation sandbox, 31B W4A16 LoRA serving verification gates, and controlled empirical studies developed for autonomous Python repository repair under strict hardware and wall-clock limits.
 
 > **Reproducibility & Scope**  
 > All source modules, declarative multi-stage ADK configurations, static validators, architecture/empirical figures, and aggregated result tables in this repository are self-authored and strictly free of proprietary competition task snapshots, held-out test patches, or third-party baseline archives.
